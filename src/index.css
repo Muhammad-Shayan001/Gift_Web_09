@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Pacifico&family=Inter:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-playful: "Fredoka", sans-serif;
+  --font-script: "Pacifico", cursive;
+  
+  --color-birthday-pink: #ff85a2;
+  --color-birthday-purple: #9b5de5;
+  --color-birthday-blue: #00bbf9;
+  --color-birthday-yellow: #fee440;
+  --color-birthday-orange: #f15bb5;
+}
+
+@layer base {
+  body {
+    @apply bg-slate-50 text-slate-900 font-playful overflow-x-hidden;
+  }
+}
+
+.glass {
+  @apply bg-white/20 backdrop-blur-md border border-white/30;
+}
+
+.text-glow {
+  text-shadow: 0 0 10px rgba(255, 255, 255, 0.8), 0 0 20px rgba(255, 133, 162, 0.5);
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-20px); }
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
